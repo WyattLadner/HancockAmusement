@@ -1,6 +1,6 @@
 {
   "league": "Wednesday A Division Pool",
-  "updated": "2026-12-11",
+  "updated": "2026-12-16",
   "source": "admin-upload",
   "statsDeadline": "All stats must be turned in by Thursday 11:00 AM at Knock Knock.",
   "footnotes": [
@@ -225,16 +225,16 @@
       "team": "8 Ball Express",
       "players": [
         {
-          "name": "Buckie",
-          "winPct": 100,
-          "wins": 40,
-          "games": 40
-        },
-        {
           "name": "Nick",
           "winPct": 87,
           "wins": 226,
           "games": 260
+        },
+        {
+          "name": "Buckie",
+          "winPct": 83,
+          "wins": 200,
+          "games": 240
         },
         {
           "name": "Gene",
