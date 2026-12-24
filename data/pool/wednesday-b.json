@@ -1,6 +1,6 @@
 {
   "league": "Wednesday B Division Pool",
-  "updated": "2026-12-18",
+  "updated": "2026-12-24",
   "source": "admin-upload",
   "statsDeadline": "All stats must be turned in by Thursday 11:00 AM at Knock Knock.",
   "footnotes": [
@@ -17,23 +17,23 @@
   "standings": [
     {
       "team": "Up In Smoke",
-      "winPct": 73,
-      "played": 15,
-      "won": 11,
+      "winPct": 75,
+      "played": 20,
+      "won": 15,
       "notes": "*"
     },
     {
       "team": "Chalk Is Cheap",
-      "winPct": 63,
-      "played": 15,
-      "won": 9.5,
+      "winPct": 68,
+      "played": 20,
+      "won": 13.5,
       "notes": ""
     },
     {
-      "team": "Kiss My 8 Ball",
+      "team": "Breaking Bad",
       "winPct": 60,
-      "played": 15,
-      "won": 9,
+      "played": 20,
+      "won": 12,
       "notes": ""
     },
     {
@@ -44,38 +44,17 @@
       "notes": ""
     },
     {
-      "team": "Breaking Bad",
-      "winPct": 53,
-      "played": 15,
-      "won": 8,
-      "notes": ""
-    },
-    {
       "team": "High Pockets",
+      "winPct": 53,
+      "played": 20,
+      "won": 10.5,
+      "notes": ""
+    },
+    {
+      "team": "Kiss My 8 Ball",
       "winPct": 50,
-      "played": 15,
-      "won": 7.5,
-      "notes": ""
-    },
-    {
-      "team": "Kiln Vfw Post 6285",
-      "winPct": 50,
-      "played": 15,
-      "won": 7.5,
-      "notes": ""
-    },
-    {
-      "team": "Honey Bee's",
-      "winPct": 47,
-      "played": 15,
-      "won": 7,
-      "notes": ""
-    },
-    {
-      "team": "Trouble Shooters",
-      "winPct": 47,
-      "played": 15,
-      "won": 7,
+      "played": 20,
+      "won": 10,
       "notes": ""
     },
     {
@@ -86,21 +65,42 @@
       "notes": ""
     },
     {
-      "team": "Rail Bums",
-      "winPct": 37,
-      "played": 15,
-      "won": 5.5,
+      "team": "Trouble Shooters",
+      "winPct": 45,
+      "played": 20,
+      "won": 9,
+      "notes": ""
+    },
+    {
+      "team": "Kiln Vfw Post 6285",
+      "winPct": 43,
+      "played": 20,
+      "won": 8.5,
       "notes": "*"
     },
     {
-      "team": "The Spotters",
-      "winPct": 20,
-      "played": 15,
-      "won": 3,
+      "team": "Honey Bee's",
+      "winPct": 40,
+      "played": 20,
+      "won": 8,
       "notes": ""
+    },
+    {
+      "team": "The Spotters",
+      "winPct": 35,
+      "played": 20,
+      "won": 7,
+      "notes": ""
+    },
+    {
+      "team": "Rail Bums",
+      "winPct": 33,
+      "played": 20,
+      "won": 6.5,
+      "notes": "*"
     }
   ],
-  "week": 3,
+  "week": 4,
   "players": [
     {
       "team": "High Pockets",
@@ -108,14 +108,14 @@
         {
           "name": "Liz",
           "winPct": 86,
-          "wins": 241,
-          "games": 280
+          "wins": 274,
+          "games": 320
         },
         {
           "name": "Bart",
-          "winPct": 84,
-          "wins": 268,
-          "games": 320
+          "winPct": 86,
+          "wins": 308,
+          "games": 360
         },
         {
           "name": "Calvin",
@@ -126,14 +126,14 @@
         {
           "name": "Vincent",
           "winPct": 81,
-          "wins": 226,
-          "games": 280
+          "wins": 259,
+          "games": 320
         },
         {
           "name": "Mickey",
-          "winPct": 76,
-          "wins": 214,
-          "games": 280
+          "winPct": 78,
+          "wins": 248,
+          "games": 320
         }
       ]
     },
@@ -142,27 +142,27 @@
       "players": [
         {
           "name": "Leo",
-          "winPct": 81,
-          "wins": 258,
-          "games": 320
+          "winPct": 82,
+          "wins": 294,
+          "games": 360
         },
         {
           "name": "Cynthia",
-          "winPct": 76,
-          "wins": 244,
-          "games": 320
-        },
-        {
-          "name": "Mandy",
-          "winPct": 72,
-          "wins": 231,
-          "games": 320
+          "winPct": 77,
+          "wins": 276,
+          "games": 360
         },
         {
           "name": "John",
-          "winPct": 70,
-          "wins": 225,
-          "games": 320
+          "winPct": 73,
+          "wins": 262,
+          "games": 360
+        },
+        {
+          "name": "Mandy",
+          "winPct": 73,
+          "wins": 262,
+          "games": 360
         }
       ]
     },
@@ -170,16 +170,10 @@
       "team": "Kiln Post 6285",
       "players": [
         {
-          "name": "Robert H",
-          "winPct": 86,
-          "wins": 207,
-          "games": 240
-        },
-        {
           "name": "Jim B",
-          "winPct": 86,
-          "wins": 275,
-          "games": 320
+          "winPct": 85,
+          "wins": 306,
+          "games": 360
         },
         {
           "name": "Wes",
@@ -194,10 +188,16 @@
           "games": 320
         },
         {
+          "name": "Robert H",
+          "winPct": 78,
+          "wins": 219,
+          "games": 280
+        },
+        {
           "name": "Curt",
           "winPct": 75,
-          "wins": 210,
-          "games": 280
+          "wins": 240,
+          "games": 320
         }
       ]
     },
@@ -235,27 +235,27 @@
       "players": [
         {
           "name": "Jay",
-          "winPct": 81,
-          "wins": 258,
-          "games": 320
+          "winPct": 78,
+          "wins": 282,
+          "games": 360
         },
         {
           "name": "Tug",
-          "winPct": 79,
-          "wins": 253,
-          "games": 320
+          "winPct": 77,
+          "wins": 277,
+          "games": 360
         },
         {
           "name": "Trey",
-          "winPct": 75,
-          "wins": 239,
-          "games": 320
+          "winPct": 74,
+          "wins": 265,
+          "games": 360
         },
         {
           "name": "David",
-          "winPct": 64,
-          "wins": 180,
-          "games": 280
+          "winPct": 63,
+          "wins": 203,
+          "games": 320
         }
       ]
     },
@@ -263,16 +263,16 @@
       "team": "Trouble Shooters",
       "players": [
         {
-          "name": "Deon",
-          "winPct": 84,
-          "wins": 67,
-          "games": 80
+          "name": "Chris",
+          "winPct": 80,
+          "wins": 96,
+          "games": 120
         },
         {
-          "name": "Chris",
-          "winPct": 79,
-          "wins": 63,
-          "games": 80
+          "name": "Deon",
+          "winPct": 80,
+          "wins": 96,
+          "games": 120
         },
         {
           "name": "Daniel",
@@ -288,15 +288,15 @@
         },
         {
           "name": "David",
-          "winPct": 57,
-          "wins": 23,
-          "games": 40
+          "winPct": 64,
+          "wins": 51,
+          "games": 80
         },
         {
           "name": "Cathy",
-          "winPct": 48,
-          "wins": 19,
-          "games": 40
+          "winPct": 50,
+          "wins": 40,
+          "games": 80
         },
         {
           "name": "Casper",
@@ -311,21 +311,21 @@
       "players": [
         {
           "name": "Dominic",
-          "winPct": 86,
-          "wins": 242,
-          "games": 280
-        },
-        {
-          "name": "Joe",
-          "winPct": 80,
-          "wins": 256,
+          "winPct": 88,
+          "wins": 282,
           "games": 320
         },
         {
+          "name": "Joe",
+          "winPct": 81,
+          "wins": 290,
+          "games": 360
+        },
+        {
           "name": "Malone",
-          "winPct": 80,
-          "wins": 224,
-          "games": 280
+          "winPct": 81,
+          "wins": 260,
+          "games": 320
         },
         {
           "name": "Hannah",
@@ -334,16 +334,16 @@
           "games": 40
         },
         {
+          "name": "Karla",
+          "winPct": 71,
+          "wins": 257,
+          "games": 360
+        },
+        {
           "name": "Lance",
           "winPct": 69,
           "wins": 165,
           "games": 240
-        },
-        {
-          "name": "Karla",
-          "winPct": 69,
-          "wins": 221,
-          "games": 320
         }
       ]
     },
@@ -352,27 +352,27 @@
       "players": [
         {
           "name": "Kenny W",
-          "winPct": 94,
-          "wins": 75,
-          "games": 80
-        },
-        {
-          "name": "Ken(oldman)",
-          "winPct": 75,
-          "wins": 241,
-          "games": 320
-        },
-        {
-          "name": "Tabatha",
-          "winPct": 75,
-          "wins": 180,
-          "games": 240
+          "winPct": 90,
+          "wins": 108,
+          "games": 120
         },
         {
           "name": "Nathaniel",
           "winPct": 75,
-          "wins": 181,
-          "games": 240
+          "wins": 209,
+          "games": 280
+        },
+        {
+          "name": "Ken(oldman)",
+          "winPct": 74,
+          "wins": 266,
+          "games": 360
+        },
+        {
+          "name": "Tabatha",
+          "winPct": 74,
+          "wins": 207,
+          "games": 280
         },
         {
           "name": "Shane Rice",
@@ -410,27 +410,33 @@
           "games": 280
         },
         {
-          "name": "Ricky",
-          "winPct": 82,
-          "wins": 261,
+          "name": "Aaron",
+          "winPct": 83,
+          "wins": 264,
           "games": 320
         },
         {
-          "name": "Aaron",
-          "winPct": 80,
-          "wins": 224,
-          "games": 280
+          "name": "Ricky",
+          "winPct": 82,
+          "wins": 294,
+          "games": 360
+        },
+        {
+          "name": "Jeremy",
+          "winPct": 70,
+          "wins": 28,
+          "games": 40
+        },
+        {
+          "name": "Karen",
+          "winPct": 68,
+          "wins": 218,
+          "games": 320
         },
         {
           "name": "Alton",
           "winPct": 68,
           "wins": 190,
-          "games": 280
-        },
-        {
-          "name": "Karen",
-          "winPct": 67,
-          "wins": 188,
           "games": 280
         },
         {
@@ -447,26 +453,26 @@
         {
           "name": "Wendell",
           "winPct": 91,
-          "wins": 290,
-          "games": 320
+          "wins": 326,
+          "games": 360
         },
         {
           "name": "Larry(rabbit)",
-          "winPct": 76,
-          "wins": 244,
-          "games": 320
+          "winPct": 77,
+          "wins": 276,
+          "games": 360
         },
         {
           "name": "Flo",
-          "winPct": 72,
-          "wins": 229,
-          "games": 320
+          "winPct": 70,
+          "wins": 252,
+          "games": 360
         },
         {
           "name": "Sybley",
-          "winPct": 67,
-          "wins": 213,
-          "games": 320
+          "winPct": 64,
+          "wins": 232,
+          "games": 360
         }
       ]
     },
@@ -509,28 +515,28 @@
       "team": "Up In Smoke",
       "players": [
         {
-          "name": "Shane M",
-          "winPct": 91,
-          "wins": 73,
-          "games": 80
-        },
-        {
           "name": "Smoke(br)",
           "winPct": 88,
-          "wins": 282,
-          "games": 320
+          "wins": 317,
+          "games": 360
+        },
+        {
+          "name": "Shane M",
+          "winPct": 88,
+          "wins": 106,
+          "games": 120
         },
         {
           "name": "Leroy",
           "winPct": 84,
-          "wins": 269,
-          "games": 320
+          "wins": 301,
+          "games": 360
         },
         {
           "name": "Stan M",
-          "winPct": 82,
-          "wins": 98,
-          "games": 120
+          "winPct": 84,
+          "wins": 134,
+          "games": 160
         }
       ]
     }
