@@ -1,6 +1,6 @@
 {
   "league": "Wednesday A Division Pool",
-  "updated": "2026-12-18",
+  "updated": "2026-12-24",
   "source": "admin-upload",
   "statsDeadline": "All stats must be turned in by Thursday 11:00 AM at Knock Knock.",
   "footnotes": [
@@ -17,37 +17,44 @@
   "standings": [
     {
       "team": "Below Average",
-      "winPct": 73,
-      "played": 15,
-      "won": 11,
+      "winPct": 75,
+      "played": 20,
+      "won": 15,
       "notes": ""
     },
     {
       "team": "8 Ball Express",
-      "winPct": 63,
+      "winPct": 57,
+      "played": 20,
+      "won": 11.5,
+      "notes": ""
+    },
+    {
+      "team": "Gone Country",
+      "winPct": 53,
       "played": 15,
-      "won": 9.5,
+      "won": 8,
       "notes": ""
     },
     {
       "team": "Miller Time",
-      "winPct": 63,
-      "played": 15,
-      "won": 9.5,
+      "winPct": 53,
+      "played": 20,
+      "won": 10.5,
       "notes": ""
     },
     {
       "team": "Two Balls Short",
-      "winPct": 55,
-      "played": 10,
-      "won": 5.5,
+      "winPct": 50,
+      "played": 15,
+      "won": 7.5,
       "notes": "B"
     },
     {
       "team": "Outsiders",
-      "winPct": 47,
-      "played": 15,
-      "won": 7,
+      "winPct": 50,
+      "played": 20,
+      "won": 10,
       "notes": ""
     },
     {
@@ -55,57 +62,56 @@
       "winPct": 43,
       "played": 15,
       "won": 6.5,
-      "notes": ""
-    },
-    {
-      "team": "Gone Country",
-      "winPct": 40,
-      "played": 10,
-      "won": 4,
-      "notes": ""
+      "notes": "B"
     },
     {
       "team": "5 Sticks & A Rack",
-      "winPct": 35,
-      "played": 10,
-      "won": 3.5,
-      "notes": "B"
+      "winPct": 43,
+      "played": 15,
+      "won": 6.5,
+      "notes": ""
     },
     {
       "team": "Ballistic Behavior",
       "winPct": 23,
-      "played": 15,
-      "won": 3.5,
+      "played": 20,
+      "won": 4.5,
       "notes": ""
     }
   ],
-  "week": 3,
+  "week": 4,
   "players": [
     {
       "team": "Gone Country",
       "players": [
         {
-          "name": "David",
-          "winPct": 80,
-          "wins": 191,
+          "name": "Wayne",
+          "winPct": 83,
+          "wins": 200,
           "games": 240
         },
         {
-          "name": "Steve(8)",
-          "winPct": 73,
-          "wins": 205,
+          "name": "David",
+          "winPct": 80,
+          "wins": 223,
           "games": 280
+        },
+        {
+          "name": "Steve(8)",
+          "winPct": 75,
+          "wins": 239,
+          "games": 320
+        },
+        {
+          "name": "Don",
+          "winPct": 72,
+          "wins": 231,
+          "games": 320
         },
         {
           "name": "Mark",
           "winPct": 71,
           "wins": 198,
-          "games": 280
-        },
-        {
-          "name": "Don",
-          "winPct": 70,
-          "wins": 197,
           "games": 280
         }
       ]
@@ -115,21 +121,15 @@
       "players": [
         {
           "name": "Clint",
-          "winPct": 87,
-          "wins": 277,
-          "games": 320
+          "winPct": 88,
+          "wins": 317,
+          "games": 360
         },
         {
-          "name": "Tommy",
+          "name": "Tommy(br)",
           "winPct": 84,
-          "wins": 268,
-          "games": 320
-        },
-        {
-          "name": "Gus",
-          "winPct": 80,
-          "wins": 209,
-          "games": 260
+          "wins": 303,
+          "games": 360
         },
         {
           "name": "Tom",
@@ -138,10 +138,16 @@
           "games": 320
         },
         {
+          "name": "Gus",
+          "winPct": 76,
+          "wins": 228,
+          "games": 300
+        },
+        {
           "name": "Buddy",
           "winPct": 69,
-          "wins": 208,
-          "games": 300
+          "wins": 233,
+          "games": 340
         }
       ]
     },
@@ -151,20 +157,20 @@
         {
           "name": "Shane",
           "winPct": 90,
-          "wins": 216,
-          "games": 240
+          "wins": 253,
+          "games": 280
         },
         {
-          "name": "Bradley(brx2)",
-          "winPct": 85,
-          "wins": 271,
-          "games": 320
-        },
-        {
-          "name": "Mike",
+          "name": "Mike(8)",
           "winPct": 84,
-          "wins": 270,
-          "games": 320
+          "wins": 301,
+          "games": 360
+        },
+        {
+          "name": "Bradley(brx2)(8)",
+          "winPct": 83,
+          "wins": 300,
+          "games": 360
         },
         {
           "name": "Chris",
@@ -174,9 +180,9 @@
         },
         {
           "name": "Donnie",
-          "winPct": 70,
-          "wins": 225,
-          "games": 320
+          "winPct": 72,
+          "wins": 260,
+          "games": 360
         }
       ]
     },
@@ -185,21 +191,15 @@
       "players": [
         {
           "name": "Marcus",
-          "winPct": 100,
-          "wins": 40,
-          "games": 40
+          "winPct": 89,
+          "wins": 71,
+          "games": 80
         },
         {
           "name": "John",
-          "winPct": 81,
-          "wins": 227,
-          "games": 280
-        },
-        {
-          "name": "Paul(8)",
-          "winPct": 79,
-          "wins": 221,
-          "games": 280
+          "winPct": 82,
+          "wins": 261,
+          "games": 320
         },
         {
           "name": "Desmond",
@@ -208,10 +208,16 @@
           "games": 320
         },
         {
+          "name": "Paul(8x2)",
+          "winPct": 75,
+          "wins": 241,
+          "games": 320
+        },
+        {
           "name": "Mike",
-          "winPct": 74,
-          "wins": 206,
-          "games": 280
+          "winPct": 73,
+          "wins": 232,
+          "games": 320
         },
         {
           "name": "Rex",
@@ -232,27 +238,27 @@
         },
         {
           "name": "Buckie",
-          "winPct": 80,
-          "wins": 225,
-          "games": 280
+          "winPct": 79,
+          "wins": 253,
+          "games": 320
         },
         {
           "name": "Bubba",
           "winPct": 77,
-          "wins": 216,
-          "games": 280
-        },
-        {
-          "name": "Gene",
-          "winPct": 76,
-          "wins": 242,
+          "wins": 246,
           "games": 320
         },
         {
+          "name": "Gene",
+          "winPct": 77,
+          "wins": 276,
+          "games": 360
+        },
+        {
           "name": "Jeff",
-          "winPct": 73,
-          "wins": 218,
-          "games": 300
+          "winPct": 71,
+          "wins": 243,
+          "games": 340
         }
       ]
     },
@@ -289,28 +295,28 @@
       "team": "5 Sticks N Rack",
       "players": [
         {
+          "name": "Chris",
+          "winPct": 78,
+          "wins": 251,
+          "games": 320
+        },
+        {
+          "name": "Noah",
+          "winPct": 76,
+          "wins": 244,
+          "games": 320
+        },
+        {
           "name": "Brian(br)",
           "winPct": 76,
           "wins": 212,
           "games": 280
         },
         {
-          "name": "Chris",
-          "winPct": 75,
-          "wins": 211,
-          "games": 280
-        },
-        {
-          "name": "Noah",
-          "winPct": 75,
-          "wins": 211,
-          "games": 280
-        },
-        {
           "name": "Tom",
-          "winPct": 64,
-          "wins": 180,
-          "games": 280
+          "winPct": 65,
+          "wins": 207,
+          "games": 320
         }
       ]
     },
@@ -318,28 +324,28 @@
       "team": "Ballistic Behavior",
       "players": [
         {
-          "name": "Aaron",
-          "winPct": 75,
-          "wins": 90,
-          "games": 120
-        },
-        {
           "name": "Trey",
           "winPct": 73,
-          "wins": 88,
-          "games": 120
+          "wins": 116,
+          "games": 160
         },
         {
-          "name": "Lauren",
-          "winPct": 51,
-          "wins": 61,
-          "games": 120
+          "name": "Aaron",
+          "winPct": 71,
+          "wins": 113,
+          "games": 160
         },
         {
           "name": "Matt",
-          "winPct": 48,
-          "wins": 57,
-          "games": 120
+          "winPct": 58,
+          "wins": 93,
+          "games": 160
+        },
+        {
+          "name": "Lauren",
+          "winPct": 53,
+          "wins": 84,
+          "games": 160
         }
       ]
     },
@@ -348,27 +354,27 @@
       "players": [
         {
           "name": "Chip",
-          "winPct": 86,
-          "wins": 241,
-          "games": 280
+          "winPct": 85,
+          "wins": 273,
+          "games": 320
         },
         {
           "name": "Joe",
-          "winPct": 82,
-          "wins": 229,
-          "games": 280
+          "winPct": 80,
+          "wins": 255,
+          "games": 320
         },
         {
           "name": "Danny",
-          "winPct": 73,
-          "wins": 204,
-          "games": 280
+          "winPct": 71,
+          "wins": 228,
+          "games": 320
         },
         {
           "name": "Holly",
-          "winPct": 73,
-          "wins": 205,
-          "games": 280
+          "winPct": 71,
+          "wins": 228,
+          "games": 320
         }
       ]
     }
