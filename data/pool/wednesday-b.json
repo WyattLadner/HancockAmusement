@@ -177,27 +177,27 @@
         },
         {
           "name": "Wes",
-          "winPct": 81,
-          "wins": 97,
-          "games": 120
+          "winPct": 84,
+          "wins": 134,
+          "games": 160
         },
         {
           "name": "Pappy B",
+          "winPct": 78,
+          "wins": 282,
+          "games": 360
+        },
+        {
+          "name": "Robert H",
           "winPct": 78,
           "wins": 250,
           "games": 320
         },
         {
-          "name": "Robert H",
-          "winPct": 78,
-          "wins": 219,
-          "games": 280
-        },
-        {
           "name": "Curt",
-          "winPct": 75,
-          "wins": 240,
-          "games": 320
+          "winPct": 76,
+          "wins": 272,
+          "games": 360
         }
       ]
     },
@@ -269,21 +269,33 @@
       "team": "Trouble Shooters",
       "players": [
         {
-          "name": "Chris",
-          "winPct": 80,
-          "wins": 96,
-          "games": 120
-        },
-        {
           "name": "Deon",
-          "winPct": 80,
-          "wins": 96,
-          "games": 120
+          "winPct": 81,
+          "wins": 129,
+          "games": 160
         },
         {
           "name": "Daniel",
           "winPct": 79,
           "wins": 95,
+          "games": 120
+        },
+        {
+          "name": "Chris",
+          "winPct": 78,
+          "wins": 124,
+          "games": 160
+        },
+        {
+          "name": "Casper",
+          "winPct": 70,
+          "wins": 56,
+          "games": 80
+        },
+        {
+          "name": "David",
+          "winPct": 67,
+          "wins": 80,
           "games": 120
         },
         {
@@ -293,22 +305,10 @@
           "games": 80
         },
         {
-          "name": "David",
-          "winPct": 64,
-          "wins": 51,
-          "games": 80
-        },
-        {
           "name": "Cathy",
           "winPct": 50,
           "wins": 40,
           "games": 80
-        },
-        {
-          "name": "Casper",
-          "winPct": 48,
-          "wins": 19,
-          "games": 40
         }
       ]
     },
